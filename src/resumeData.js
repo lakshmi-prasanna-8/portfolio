@@ -1,5 +1,5 @@
 export const profile = {
-  name: 'Lakshmi Prasanna Valdas',
+  name: 'Lakshmi Prasanna',
   headline: 'AI/ML Engineer',
   tagline: 'Machine Learning · Agentic AI · Generative AI · RAG · MLOps',
   summary: 'AI/ML Engineer with 3+ years of experience building production-grade machine learning systems across healthcare, financial services, and enterprise technology. I combine supervised learning, deep learning, and NLP with Agentic AI, Retrieval-Augmented Generation (RAG), LLMOps, and Responsible AI.',

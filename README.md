@@ -1,13 +1,13 @@
-# Lakshmi Prasanna Valdas — AI/ML Engineer Portfolio
+# Lakshmi Prasanna — Portfolio
 
 [View the portfolio](https://lakshmi-prasanna-8.github.io/portfolio/)
 
 AI/ML Engineer with 3+ years of experience building production-grade machine learning systems in healthcare, financial services and enterprise technology.
 
-## Highlights
+## Overview
 - Current experience: Cigna Healthcare — Agentic AI prior authorization, healthcare policy RAG, streaming claims fraud detection, clinical NLP, risk stratification and MLOps.
 - Previous experience: Morgan Stanley and Dell Technologies.
-- Selected projects: Multimodal Financial Document Intelligence & QA and Real-Time Enterprise Anomaly & Fraud Detection Engine.
+- Projects: Multimodal Financial Document Intelligence & QA and Real-Time Enterprise Anomaly & Fraud Detection Engine.
 - Full technical skills, education, Oracle certifications and a downloadable resume.
 - Resume-aware portfolio assistant (local, keyword-based; no backend or API key required).
 
